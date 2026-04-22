@@ -1,0 +1,121 @@
+<!-- ================= INDEX.html ================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxe Jewellery</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">LUXE</div>
+  <div class="menu-toggle">☰</div>
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#collections">Collections</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Elegance Redefined</h1>
+    <p>Experience timeless luxury jewellery</p>
+    <a href="#products" class="btn">Shop Now</a>
+  </div>
+</section>
+
+<!-- COLLECTIONS -->
+<section id="collections" class="collections">
+  <h2>Our Collections</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1605106702842-01a887a31122" alt="ring">
+      <h3>Rings</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638" alt="necklace">
+      <h3>Necklaces</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f" alt="earrings">
+      <h3>Earrings</h3>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section class="trust">
+  <div>✔ BIS Hallmarked Gold</div>
+  <div>✔ Certified Diamonds</div>
+  <div>✔ Lifetime Exchange</div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="products">
+  <h2>Best Sellers</h2>
+  <div class="product-grid">
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1605106702842-01a887a31122" alt="ring">
+      <h3>Royal Gold Ring</h3>
+      <p>₹14,999</p>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638" alt="necklace">
+      <h3>Diamond Necklace</h3>
+      <p>₹59,999</p>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f" alt="earrings">
+      <h3>Luxury Earrings</h3>
+      <p>₹11,999</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>Exclusive Offer</h2>
+  <p>Get 10% off on your first purchase</p>
+  <input type="email" placeholder="Enter your email">
+  <button>Subscribe</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Luxe Jewellery | Premium Experience</p>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="#" class="whatsapp">💬</a>
+
+<script>
+// Mobile menu toggle
+const toggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('nav ul');
+
+toggle.addEventListener('click', () => {
+  nav.classList.toggle('active');
+});
+</script>
+
+</body>
+</html>
+
+
+/* ================= STYLE.css ================= */

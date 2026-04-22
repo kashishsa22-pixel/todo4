@@ -1,0 +1,218 @@
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #000;
+  color: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  position: sticky;
+  top: 0;
+  background: rgba(0,0,0,0.9);
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  color: #D4AF37;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+}
+
+.navbar a:hover {
+  color: #D4AF37;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)), url('https://images.unsplash.com/photo-1617038220319-276d3cfab638');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 70px;
+  font-family: 'Playfair Display', serif;
+  color: #D4AF37;
+}
+
+.btn {
+  background: linear-gradient(45deg, #D4AF37, #FFD700);
+  padding: 12px 30px;
+  border-radius: 30px;
+  color: black;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #D4AF37;
+}
+
+/* COLLECTIONS */
+.collections {
+  text-align: center;
+  padding: 60px;
+}
+
+.collections h2 {
+  color: #D4AF37;
+  font-family: 'Playfair Display';
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  border: 1px solid #D4AF37;
+  padding: 20px;
+  transition: 0.4s;
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.card:hover {
+  transform: scale(1.05) rotateY(10deg);
+}
+
+/* TRUST */
+.trust {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 40px;
+  background: #111;
+  color: #D4AF37;
+}
+
+/* PRODUCTS */
+.products {
+  text-align: center;
+  padding: 60px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.product {
+  border: 1px solid #D4AF37;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.product img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.product:hover img {
+  transform: scale(1.1) rotateY(15deg);
+}
+
+.product:hover {
+  transform: translateY(-10px);
+}
+
+/* CTA */
+.cta {
+  text-align: center;
+  padding: 60px;
+}
+
+.cta input {
+  padding: 12px;
+  border-radius: 20px;
+  border: none;
+}
+
+.cta button {
+  padding: 12px 25px;
+  border-radius: 20px;
+  background: linear-gradient(45deg, #D4AF37, #FFD700);
+  border: none;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: #aaa;
+}
+
+/* WHATSAPP */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .navbar ul {
+    display: none;
+    flex-direction: column;
+    background: black;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    padding: 20px;
+  }
+
+  .navbar ul.active {
+    display: flex;
+  }
+
+  .hero h1 {
+    font-size: 40p
